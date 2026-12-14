@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17110d">
+  <title>Dabba Party | The Great Menu Mystery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Dabba Party home"><span class="brand-icon">🍛</span><span>DABBA<span class="brand-accent">PARTY</span></span></a>
+    <div class="topbar-right"><span class="host-pill"><i></i> HOST MODE</span><button id="soundToggle" class="icon-button" aria-label="Toggle sound" title="Toggle sound">🔊</button><button id="fullscreenBtn" class="icon-button" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button></div>
+  </header>
+
+  <main id="app" class="app-shell">
+    <section id="welcomeScreen" class="screen welcome-screen">
+      <div class="welcome-copy">
+        <p class="eyebrow">TEAM B PRESENTS</p>
+        <h1 id="welcomeTitle">THE GREAT<br><span>MENU MYSTERY</span></h1>
+        <p id="welcomeMessage" class="welcome-message">Can you guess what we're serving?</p>
+        <div class="team-versus"><div><small>THE HOSTS</small><strong id="hostTeam">Khao Piyo Aish Karo</strong></div><b>VS</b><div><small>THE GUESSERS</small><strong id="challengerTeam">Sahbhojan</strong></div></div>
+        <div class="welcome-actions"><button id="startBtn" class="primary-button">LET'S PLAY <span>→</span></button><button id="teamIntroBtn" class="secondary-button team-intro-home-btn">MEET TEAM B <span>✦</span></button></div>
+        <p class="microcopy">One blurry picture. One verbal guess. Let the fun begin!</p>
+      </div>
+      <div class="welcome-art" aria-hidden="true"><div class="food-orbit orbit-a">🥘</div><div class="food-orbit orbit-b">🍕</div><div class="food-orbit orbit-c">🍮</div><div class="food-plate"><span>🍛</span></div><div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✧</div><div class="art-caption">GUESS<br>WHAT'S<br>COOKING?</div></div>
+    </section>
+
+    <section id="teamIntroScreen" class="screen team-intro-screen hidden">
+      <div class="team-intro-heading">
+        <p class="eyebrow">THE PEOPLE BEHIND THE PARTY</p>
+        <h1>MEET THE <span>TEAM</span></h1>
+        <p id="teamIntroSubtitle">The faces, the talent and the people making it happen.</p>
+      </div>
+      <div class="team-stage" id="teamStage">
+        <div class="team-stage-decoration decoration-left">✦</div><div class="team-stage-decoration decoration-right">✧</div>
+        <div class="member-photo-shell" id="memberPhotoShell"><img id="memberPhoto" src="assets/images/team/t1.png" alt="Team member"><span id="memberNumber" class="member-number">01 / 03</span><span id="captainBadge" class="captain-badge hidden">👑 TEAM CAPTAIN</span></div>
+        <div class="member-details" id="memberDetails"><p id="memberRoleLabel" class="member-role-label">THE MASTER MIND</p><h2 id="memberName">Team Member 1</h2><div class="member-divider"><span>✦</span></div><p id="memberResponsibility" class="member-responsibility">Keeping the team organised and ready.</p><p id="memberBio" class="member-bio"></p></div>
+      </div>
+      <div class="team-progress" id="teamProgress" aria-label="Team member progress"></div>
+      <div class="team-intro-controls"><button id="teamPrevBtn" class="secondary-button" disabled>← PREVIOUS</button><button id="teamNextBtn" class="primary-button">NEXT MEMBER <span>→</span></button></div>
+      <div class="team-intro-bottom"><button id="teamBackHomeBtn" class="text-button">← BACK TO HOME</button><button id="musicToggleBtn" class="music-toggle">♫ PLAY BACKGROUND MUSIC</button></div>
+      <audio id="teamBackgroundMusic" src="assets/sounds/bgsong.mp3" loop preload="none"></audio>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen hidden">
+      <div class="game-heading"><div><p class="eyebrow">THE MENU MYSTERY</p><h2>What's in the <span>dabba?</span></h2></div><div class="question-counter" id="questionCounter">QUESTION 01 / 03</div></div>
+      <div class="game-layout">
+        <div class="photo-panel">
+          <div class="photo-topline"><span class="live-dot"></span><span>FOOD MYSTERY</span><span id="blurStatus" class="blur-status">LEVEL 1 · SUPER BLURRY</span></div>
+          <div class="photo-frame" id="photoFrame"><img id="foodImage" alt="Mystery food item"><div id="imagePlaceholder" class="image-placeholder hidden">🍽️<span>Add a food photo in data.json</span></div><div class="photo-vignette"></div><div class="photo-stamp">SECRET<br>RECIPE</div></div>
+          <div class="blur-track"><div id="blurProgress" class="blur-progress"></div></div>
+          <div class="photo-footer"><span>👀 Take a good look!</span><span id="blurPercent">100% BLUR</span></div>
+        </div>
+        <aside class="host-panel">
+          <div class="host-panel-header"><span class="host-icon">🎤</span><div><strong>Team A, your turn!</strong><small>Listen to their verbal guess</small></div></div>
+          <div class="timer-wrap"><span class="timer-label">TIME TO GUESS</span><div id="timer" class="timer">15</div><span class="timer-unit">SECONDS</span></div>
+          <div class="hint-box"><span>💡</span><div><small>NEED A CLUE?</small><p id="hintText">A delicious surprise is waiting...</p></div></div>
+          <div class="answer-area"><p class="answer-label">HOST: CHECK THEIR ANSWER</p><div id="answerOptions" class="answer-options"></div><button id="revealAnswerBtn" class="secondary-button">REVEAL ANSWER</button></div>
+          <p class="host-note">Team B host: select the answer Team A says aloud. No points, just fun!</p>
+        </aside>
+      </div>
+      <div class="game-bottom"><span id="questionDescription" class="question-description">A mystery dish is waiting to be discovered.</span><button id="nextBtn" class="primary-button next-button" disabled>NEXT ITEM <span>→</span></button></div>
+    </section>
+
+    <section id="resultScreen" class="screen result-screen hidden">
+      <div class="result-confetti" aria-hidden="true">✦　✧　✦　✧　✦</div>
+      <div id="resultIcon" class="result-icon">🎉</div><p id="resultEyebrow" class="eyebrow">ANSWER REVEALED</p><h2 id="resultTitle">YOU GOT IT!</h2>
+      <div class="result-photo-wrap"><img id="resultImage" alt="Revealed food"></div>
+      <p class="result-caption">THE DISH WAS</p><h3 id="resultFoodName">PAV BHAJI</h3><p id="resultDescription" class="result-description"></p>
+      <button id="resultNextBtn" class="primary-button">NEXT MYSTERY <span>→</span></button>
+    </section>
+
+    <section id="finalScreen" class="screen final-screen hidden">
+      <div class="final-top"><p class="eyebrow">THE WAIT IS OVER</p><h1>THE GRAND<br><span>MENU REVEAL!</span></h1><p id="finalTagline">Khao Piyo Aish Karo!</p></div>
+      <div class="menu-card">
+        <div class="menu-card-top"><span>🍽️</span><p>YOU'VE SEEN THE MYSTERY...</p><h2 id="finalTeamName">KHAO PIYO AISH KARO</h2><div class="menu-ornament">✦ ━━━━━━━━━ ✦</div><h3 id="finalHeading">OUR GRAND MENU</h3></div>
+        <div id="menuCategories" class="menu-categories"></div>
+        <div class="menu-card-footer"><span>❤️</span><p id="finalFooter">Made with love by Team B</p><span>❤️</span></div>
+      </div>
+      <div class="final-actions"><button id="restartBtn" class="secondary-button">↻ PLAY AGAIN</button><button id="fullscreenFinalBtn" class="primary-button">FULL SCREEN <span>⛶</span></button></div>
+    </section>
+
+    <div id="errorBanner" class="error-banner hidden" role="alert"></div>
+  </main>
+  <footer class="page-footer"><span>MADE FOR OFFICE DABBA PARTY</span><span>KHAAO · PIYOO · AISH KARO! ✨</span></footer>
+  <script src="js/app.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/menu-reveal.js"></script>
+  <script src="js/team-intro.js"></script>
+</body>
+</html>

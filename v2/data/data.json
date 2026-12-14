@@ -1,0 +1,88 @@
+{
+  "game": {
+    "title": "The Great Menu Mystery",
+    "teamName": "Khao Piyo Aish Karo",
+    "challengerTeam": "Sahbhojan",
+    "welcomeMessage": "Can you guess what we're serving?",
+    "timerSeconds": 15,
+    "progressiveBlur": true,
+    "startBlurPx": 24,
+    "showHints": true,
+    "soundEffects": true
+  },
+  "questions": [
+    {
+      "id": 1,
+      "foodName": "Pav Bhaji",
+      "image": "assets/images/food/pav-bhaji.svg",
+      "blurImage": "",
+      "hint": "A famous Mumbai street-food favourite.",
+      "options": [
+        "Pav Bhaji",
+        "Misal Pav",
+        "Vada Pav",
+        "Chole Bhature"
+      ],
+      "correctAnswer": "Pav Bhaji",
+      "description": "Spicy vegetable mash served with buttery bread."
+    },
+    {
+      "id": 2,
+      "foodName": "Veg Biryani",
+      "image": "assets/images/food/veg-biryani.svg",
+      "blurImage": "",
+      "hint": "Fragrant rice layered with spices and vegetables.",
+      "options": [
+        "Veg Pulao",
+        "Veg Biryani",
+        "Jeera Rice",
+        "Fried Rice"
+      ],
+      "correctAnswer": "Veg Biryani",
+      "description": "Aromatic rice cooked with vegetables and whole spices."
+    },
+    {
+      "id": 3,
+      "foodName": "Gulab Jamun",
+      "image": "assets/images/food/gulab-jamun.svg",
+      "blurImage": "",
+      "hint": "A classic Indian sweet soaked in syrup.",
+      "options": [
+        "Rasgulla",
+        "Jalebi",
+        "Gulab Jamun",
+        "Rasmalai"
+      ],
+      "correctAnswer": "Gulab Jamun",
+      "description": "Soft, golden dumplings soaked in fragrant sugar syrup."
+    }
+  ],
+  "finalMenu": {
+    "heading": "Our Grand Menu",
+    "tagline": "Khao Piyo Aish Karo!",
+    "categories": [
+      {
+        "name": "Street Food Special",
+        "icon": "🥘",
+        "items": [
+          "Pav Bhaji"
+        ]
+      },
+      {
+        "name": "Main Course",
+        "icon": "🍚",
+        "items": [
+          "Veg Biryani"
+        ]
+      },
+      {
+        "name": "Sweet Endings",
+        "icon": "🍮",
+        "items": [
+          "Gulab Jamun"
+        ]
+      }
+    ],
+    "footer": "Made with love by Team B ❤️"
+  }
+}

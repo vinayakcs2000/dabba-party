@@ -1,0 +1,3 @@
+Copy your own MP3 file into this folder and name it exactly:
+bgsong.mp3
+The team introduction page is already configured to play assets/sounds/bgsong.mp3.
