@@ -6,7 +6,7 @@
     soundEnabled: true, audioContext: null
   };
   const $ = (id) => document.getElementById(id);
-  const screens = ["welcomeScreen","gameScreen","resultScreen","finalScreen"];
+  const screens = ["welcomeScreen","teamIntroScreen","gameScreen","resultScreen","finalScreen"];
   function showScreen(id) {
     screens.forEach(screen => $(screen).classList.toggle("hidden", screen !== id));
     window.scrollTo({top:0, behavior:"smooth"});
@@ -90,6 +90,5 @@
     state.currentIndex = 0; playTone(660,.15); window.DabbaGame.loadQuestion();
   });
   window.DabbaApp = {state,$,showScreen,showError,hideError,escapeHtml,playTone,stopClocks};
-  document.addEventListener("DOMContentLoaded", loadConfig);
   loadConfig();
 })();

@@ -1,0 +1,33 @@
+{
+  "teamName": "Khao Piyo Aish Karo",
+  "title": "Meet the Team",
+  "subtitle": "The faces, the talent and the people making this Dabba Party unforgettable.",
+  "backgroundMusic": "assets/sounds/bgsong.mp3",
+  "captainId": "t2",
+  "members": [
+    {
+      "id": "t1",
+      "name": "Team Member 1",
+      "role": "THE CREATIVE SPARK",
+      "responsibility": "Ideas, planning and bringing the fun vibes.",
+      "bio": "The energy behind the team. Replace this line with a short introduction.",
+      "image": "assets/images/team/t1.png"
+    },
+    {
+      "id": "t2",
+      "name": "Team Member 2",
+      "role": "THE TEAM CAPTAIN",
+      "responsibility": "Leading the team and keeping everyone in sync.",
+      "bio": "Meet the captain who keeps the whole crew moving together.",
+      "image": "assets/images/team/t2.png"
+    },
+    {
+      "id": "t3",
+      "name": "Team Member 3",
+      "role": "THE OPERATIONS PRO",
+      "responsibility": "Coordination, arrangements and making things happen.",
+      "bio": "The dependable organiser who makes sure every detail is covered.",
+      "image": "assets/images/team/t3.png"
+    }
+  ]
+}

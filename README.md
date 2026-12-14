@@ -95,3 +95,35 @@ Edit `finalMenu.categories`. Each category has a `name`, optional `icon`, and an
 - Sound is generated in the browser and starts after user interaction.
 - The included sample food pictures are simple placeholder illustrations. Replace them with photos of your actual menu dishes.
 - If you change JSON, refresh the browser to reload the configuration.
+
+
+## Team B introduction page
+
+The home page now has a **MEET TEAM B** button. It opens a member-by-member introduction page with a photo, name, role, responsibility, short bio and a captain badge. Use Previous / Next to introduce each person. The last member's Next button returns to the home page. Background music loops on this page only.
+
+### Update team members
+
+Edit **`data/team.json`** (separate from the game/menu configuration). Example member:
+
+```json
+{
+  "id": "t1",
+  "name": "Your Name",
+  "role": "THE CREATIVE SPARK",
+  "responsibility": "Planning and coordination.",
+  "bio": "A short introduction about this member.",
+  "image": "assets/images/team/t1.png"
+}
+```
+
+- Replace `name`, `role`, `responsibility` and `bio` for each member.
+- Put each member's photo in `assets/images/team/` and update the `image` path. PNG, JPG and WebP are supported by browsers.
+- Set `captainId` to the `id` of the captain. Only that member receives the captain badge.
+- Add or remove objects in the `members` array to match your team size. The page creates the navigation automatically.
+- Change `teamName`, `title` and `subtitle` to update the introduction heading and copy.
+
+### Add the background song
+
+Copy your MP3 file into **`assets/sounds/`** and name it exactly **`bgsong.mp3`**. The page is already configured to use `assets/sounds/bgsong.mp3`. The browser may block automatic playback; if that happens, click **PLAY BACKGROUND MUSIC** on the team page. Music stops when you leave the introduction page.
+
+The included `t1.png`, `t2.png` and `t3.png` are demo placeholders. Replace them with your actual team photos while keeping the filenames, or update their paths in `data/team.json`.

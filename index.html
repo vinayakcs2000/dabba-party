@@ -24,10 +24,27 @@
         <h1 id="welcomeTitle">THE GREAT<br><span>MENU MYSTERY</span></h1>
         <p id="welcomeMessage" class="welcome-message">Can you guess what we're serving?</p>
         <div class="team-versus"><div><small>THE HOSTS</small><strong id="hostTeam">Khao Piyo Aish Karo</strong></div><b>VS</b><div><small>THE GUESSERS</small><strong id="challengerTeam">Sahbhojan</strong></div></div>
-        <button id="startBtn" class="primary-button">LET'S PLAY <span>→</span></button>
+        <div class="welcome-actions"><button id="startBtn" class="primary-button">LET'S PLAY <span>→</span></button><button id="teamIntroBtn" class="secondary-button team-intro-home-btn">MEET TEAM B <span>✦</span></button></div>
         <p class="microcopy">One blurry picture. One verbal guess. Let the fun begin!</p>
       </div>
       <div class="welcome-art" aria-hidden="true"><div class="food-orbit orbit-a">🥘</div><div class="food-orbit orbit-b">🍕</div><div class="food-orbit orbit-c">🍮</div><div class="food-plate"><span>🍛</span></div><div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✧</div><div class="art-caption">GUESS<br>WHAT'S<br>COOKING?</div></div>
+    </section>
+
+    <section id="teamIntroScreen" class="screen team-intro-screen hidden">
+      <div class="team-intro-heading">
+        <p class="eyebrow">THE PEOPLE BEHIND THE PARTY</p>
+        <h1>MEET THE <span>TEAM</span></h1>
+        <p id="teamIntroSubtitle">The faces, the talent and the people making it happen.</p>
+      </div>
+      <div class="team-stage">
+        <div class="team-stage-decoration decoration-left">✦</div><div class="team-stage-decoration decoration-right">✧</div>
+        <div class="member-photo-shell"><img id="memberPhoto" src="assets/images/team/t1.png" alt="Team member"><span id="memberNumber" class="member-number">01 / 03</span><span id="captainBadge" class="captain-badge hidden">👑 TEAM CAPTAIN</span></div>
+        <div class="member-details"><p id="memberRoleLabel" class="member-role-label">THE MASTER MIND</p><h2 id="memberName">Team Member 1</h2><div class="member-divider"><span>✦</span></div><p id="memberResponsibility" class="member-responsibility">Keeping the team organised and ready.</p><p id="memberBio" class="member-bio"></p></div>
+      </div>
+      <div class="team-progress" id="teamProgress" aria-label="Team member progress"></div>
+      <div class="team-intro-controls"><button id="teamPrevBtn" class="secondary-button" disabled>← PREVIOUS</button><button id="teamNextBtn" class="primary-button">NEXT MEMBER <span>→</span></button></div>
+      <div class="team-intro-bottom"><button id="teamBackHomeBtn" class="text-button">← BACK TO HOME</button><button id="musicToggleBtn" class="music-toggle">♫ PLAY BACKGROUND MUSIC</button></div>
+      <audio id="teamBackgroundMusic" src="assets/sounds/bgsong.mp3" loop preload="none"></audio>
     </section>
 
     <section id="gameScreen" class="screen game-screen hidden">
@@ -74,5 +91,6 @@
   <script src="js/app.js"></script>
   <script src="js/game.js"></script>
   <script src="js/menu-reveal.js"></script>
+  <script src="js/team-intro.js"></script>
 </body>
 </html>
