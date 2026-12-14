@@ -1,0 +1,104 @@
+{
+  "game": {
+    "title": "The Great Menu Mystery",
+    "teamName": "Khao Piyo Aish Karo",
+    "challengerTeam": "Sahbhojan",
+    "welcomeMessage": "Can you guess what we're serving?",
+    "timerSeconds": 15,
+    "progressiveBlur": true,
+    "startBlurPx": 24,
+    "showHints": true,
+    "soundEffects": true
+  },
+  "questions": [
+    {
+      "id": 1,
+      "foodName": "Pav Bhaji",
+      "image": "assets/images/food/pav-bhaji.jpg",
+      "blurImage": "",
+      "hint": "A famous Mumbai street-food favourite.",
+      "options": [
+        "Pav Bhaji",
+        "Misal Pav",
+        "Vada Pav",
+        "Chole Bhature"
+      ],
+      "correctAnswer": "Pav Bhaji",
+      "description": "Spicy vegetable mash served with buttery bread."
+    },
+    {
+      "id": 2,
+      "foodName": "Paneer Butter Masala",
+      "image": "assets/images/food/paneer-butter-masala.jpg",
+      "blurImage": "",
+      "hint": "Creamy, tomato-rich and loved with naan.",
+      "options": [
+        "Kadai Paneer",
+        "Paneer Butter Masala",
+        "Palak Paneer",
+        "Shahi Paneer"
+      ],
+      "correctAnswer": "Paneer Butter Masala",
+      "description": "Soft paneer cubes in a velvety tomato-cashew gravy."
+    },
+    {
+      "id": 3,
+      "foodName": "Masala Dosa",
+      "image": "assets/images/food/masala-dosa.jpg",
+      "blurImage": "",
+      "hint": "Crispy South Indian crepe with a potato filling.",
+      "options": [
+        "Uttapam",
+        "Idli Sambar",
+        "Masala Dosa",
+        "Medu Vada"
+      ],
+      "correctAnswer": "Masala Dosa",
+      "description": "A golden crisp crepe filled with spiced potato."
+    },
+    {
+      "id": 4,
+      "foodName": "Gulab Jamun",
+      "image": "assets/images/food/gulab-jamun.jpg",
+      "blurImage": "",
+      "hint": "Soft, syrupy and always the last bite.",
+      "options": [
+        "Rasgulla",
+        "Jalebi",
+        "Gulab Jamun",
+        "Kheer"
+      ],
+      "correctAnswer": "Gulab Jamun",
+      "description": "Warm milk dumplings soaked in cardamom syrup."
+    }
+  ],
+  "finalMenu": {
+    "heading": "Our Grand Menu",
+    "tagline": "Khao Piyo Aish Karo!",
+    "categories": [
+      {
+        "name": "Street Food Special",
+        "icon": "🥘",
+        "items": [
+          "Pav Bhaji",
+          "Masala Dosa"
+        ]
+      },
+      {
+        "name": "Main Course",
+        "icon": "🍛",
+        "items": [
+          "Paneer Butter Masala"
+        ]
+      },
+      {
+        "name": "Sweet Endings",
+        "icon": "🍮",
+        "items": [
+          "Gulab Jamun"
+        ]
+      }
+    ],
+    "footer": "Made with love by Team B ❤️"
+  }
+}
