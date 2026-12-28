@@ -12,40 +12,40 @@
       "id": "t2",
       "name": "Chaitanya",
       "role": "THE TEAM CAPTAIN",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Methi Masala",
+      "bio": "Contributing Methi Masala to the team menu.",
       "image": "assets/images/team/Chaitanya.jpg"
     },
     {
       "id": "t1",
       "name": "Akash",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Salad and presentation with Chetan, Atish and Vinayak.",
+      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Akash.jpeg"
     },
     {
       "id": "t3",
       "name": "Atish",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Salad and presentation with Chetan, Vinayak and Akash.",
+      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Atish.jpg"
     },
     {
       "id": "t4",
       "name": "Akshay",
       "role": "TEAM MEMBER",
-      "responsibility": "Leading the team and keeping everyone in sync.",
-      "bio": "Meet the captain who keeps the whole crew moving together.",
+      "responsibility": "Chole",
+      "bio": "Contributing Chole to the team menu.",
       "image": "assets/images/team/Akshay.png"
     },
     {
       "id": "t5",
       "name": "Chetan",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Salad and presentation with Atish, Vinayak and Akash.",
+      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Chetan.png"
     },
     {
@@ -60,72 +60,72 @@
       "id": "t7",
       "name": "Ganesh",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Mix Fries and Kheer",
+      "bio": "Contributing Mix Fries and Kheer to the team menu.",
       "image": "assets/images/team/Ganesh.jpg"
     },
     {
       "id": "t8",
       "name": "Gouri Mam",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Kadhi Pakoda and Pavta Bhat",
+      "bio": "Preparing Kadhi Pakoda with Riya and contributing Pavta Bhat.",
       "image": "assets/images/team/Gouri mam.JPG"
     },
     {
       "id": "t9",
       "name": "Marina",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Papadi Chat with Vaibhav",
+      "bio": "Working with Vaibhav to contribute Papadi Chat.",
       "image": "assets/images/team/Marina.jpeg"
     },
     {
       "id": "t10",
       "name": "Neha",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Bread Cutlets and Bounty Bar",
+      "bio": "Contributing Bread Cutlets and Bounty Bar to the team menu.",
       "image": "assets/images/team/Neha.jpeg"
     },
     {
       "id": "t11",
       "name": "Pallavi",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Gajar Halwa",
+      "bio": "Bringing Gajar Halwa to finish the team menu on a sweet note.",
       "image": "assets/images/team/Pallavi.jpeg"
     },
     {
       "id": "t12",
       "name": "Riya",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Kadhi Pakoda with Gouri Mam",
+      "bio": "Preparing Kadhi Pakoda together with Gouri Mam.",
       "image": "assets/images/team/Riya.jpg"
     },
     {
       "id": "t13",
       "name": "Sourabh",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Chapati",
+      "bio": "Contributing Chapati to the team menu.",
       "image": "assets/images/team/sourabh.png"
     },
     {
       "id": "t14",
       "name": "Vaibhav",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Papadi Chat with Marina",
+      "bio": "Working with Marina to contribute Papadi Chat.",
       "image": "assets/images/team/vaibhav.jpg"
     },
     {
       "id": "t15",
       "name": "Vinayak",
       "role": "TEAM MEMBER",
-      "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
+      "responsibility": "Salad and presentation with Chetan, Atish and Akash.",
+      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Vinayak.jpg"
     }
   ]

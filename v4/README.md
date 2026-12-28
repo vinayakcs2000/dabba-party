@@ -11,9 +11,9 @@ Internet is only used for the Google Fonts; offline it falls back to Georgia.
 `index.html` screens · `css/style.css` all design · `js/app.js` loading/navigation/sound/fullscreen · `js/game.js` game · `js/team-intro.js` Team B · `js/menu-reveal.js` menu · `data/data.json` game + menu · `data/team.json` team · `assets/` images and music.
 
 ## Customise (no code edits needed)
-- **Add a question:** copy a block inside `questions` in `data/data.json`. `correctAnswer` must exactly match one entry in `options`.
-- **Food images:** put files in `assets/images/food/` and set `image`. Optional `blurImage` = separate picture shown during the timer.
-- **Final menu:** edit `finalMenu` (categories → items). Add, rename or reorder freely.
+- **Mystery questions:** use dishes from `finalMenu` in `data/data.json`; each question's `image` should point to that dish's original menu image in `assets/images/menu/`. `correctAnswer` must exactly match one entry in `options`.
+- **Food images:** menu photos are in `assets/images/menu/`. Optional `blurImage` = separate picture shown during the timer.
+- **Final menu:** edit `finalMenu` (categories → items with `name` and `image`). Add, rename or reorder dishes; store menu photos in `assets/images/menu/`.
 - **Settings:** `timerSeconds`, `startBlurPx`, `progressiveBlur`, `showHints`, `soundEffects` (true/false) in `game`.
 - **Team members:** add an object to `members` in `data/team.json` (unique `id`, name, role, responsibility, bio, image).
 - **Captain:** set `captainId` to the member's `id`. Only that member gets the TEAM CAPTAIN crown.

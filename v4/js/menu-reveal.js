@@ -9,7 +9,16 @@ const MenuReveal = {
     const box = $('#m-cats'); box.replaceChildren();
     m.categories.forEach(c => {
       const s = el('div', 'cat'), h = el('h4'); h.append(el('i'), el('span', '', (c.icon ? c.icon + '  ' : '') + c.name), el('i'));
-      const ul = el('ul'); (c.items || []).forEach(x => ul.append(el('li', '', x))); s.append(h, ul); box.append(s);
+      const ul = el('ul');
+      (c.items || []).forEach(x => {
+        const item = typeof x === 'string' ? { name: x } : x, li = el('li', 'menu-item');
+        if (item.image) {
+          const photo = el('div', 'menu-photo'), img = el('img');
+          img.alt = item.name; img.loading = 'lazy'; safeImg(img, item.image); photo.append(img); li.append(photo);
+        }
+        li.append(el('span', '', item.name)); ul.append(li);
+      });
+      s.append(h, ul); box.append(s);
     });
     App.show('screen-menu'); const card = $('.menucard'); card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
     App.sfx('fanfare'); this.confetti();

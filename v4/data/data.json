@@ -13,92 +13,262 @@
   "questions": [
     {
       "id": 1,
-      "foodName": "Pav Bhaji",
-      "image": "assets/images/food/pav-bhaji.jpg",
+      "foodName": "Bread Cutlets",
+      "image": "assets/images/menu/bread-cutlets.jpg",
       "blurImage": "",
-      "hint": "A famous Mumbai street-food favourite.",
+      "hint": "A crisp savoury snack made with bread.",
       "options": [
-        "Pav Bhaji",
-        "Misal Pav",
-        "Vada Pav",
-        "Chole Bhature"
+        "Bread Cutlets",
+        "Papadi Chat",
+        "Bhopla Soup",
+        "Mix Fries"
       ],
-      "correctAnswer": "Pav Bhaji",
-      "description": "Spicy vegetable mash served with buttery bread."
+      "correctAnswer": "Bread Cutlets",
+      "description": "Crisp bread cutlets served as a savoury starter."
     },
     {
       "id": 2,
-      "foodName": "Paneer Butter Masala",
-      "image": "assets/images/food/paneer-butter-masala.jpg",
+      "foodName": "Papadi Chat",
+      "image": "assets/images/menu/papadi-chat.jpg",
       "blurImage": "",
-      "hint": "Creamy, tomato-rich and loved with naan.",
+      "hint": "Crisp papadi with a sweet and tangy topping.",
       "options": [
-        "Kadai Paneer",
-        "Paneer Butter Masala",
-        "Palak Paneer",
-        "Shahi Paneer"
+        "Papadi Chat",
+        "Bread Cutlets",
+        "Salad",
+        "Bhopla Soup"
       ],
-      "correctAnswer": "Paneer Butter Masala",
-      "description": "Soft paneer cubes in a velvety tomato-cashew gravy."
+      "correctAnswer": "Papadi Chat",
+      "description": "Crisp papadi topped with a mix of flavours and textures."
     },
     {
       "id": 3,
-      "foodName": "Masala Dosa",
-      "image": "assets/images/food/masala-dosa.jpg",
+      "foodName": "Bhopla Soup",
+      "image": "assets/images/menu/bhopla-soup.jpg",
       "blurImage": "",
-      "hint": "Crispy South Indian crepe with a potato filling.",
+      "hint": "A warm soup made with pumpkin.",
       "options": [
-        "Uttapam",
-        "Idli Sambar",
-        "Masala Dosa",
-        "Medu Vada"
+        "Bhopla Soup",
+        "Kadhi Pakoda",
+        "Methi Masala",
+        "Rice Kheer"
       ],
-      "correctAnswer": "Masala Dosa",
-      "description": "A golden crisp crepe filled with spiced potato."
+      "correctAnswer": "Bhopla Soup",
+      "description": "A comforting pumpkin soup."
     },
     {
       "id": 4,
-      "foodName": "Gulab Jamun",
-      "image": "assets/images/food/gulab-jamun.jpg",
+      "foodName": "Chole",
+      "image": "assets/images/menu/chole.jpg",
       "blurImage": "",
-      "hint": "Soft, syrupy and always the last bite.",
+      "hint": "A hearty curry made with chickpeas.",
       "options": [
-        "Rasgulla",
-        "Jalebi",
-        "Gulab Jamun",
-        "Kheer"
+        "Chole",
+        "Methi Masala",
+        "Kadhi Pakoda",
+        "Gajar Halwa"
       ],
-      "correctAnswer": "Gulab Jamun",
-      "description": "Warm milk dumplings soaked in cardamom syrup."
+      "correctAnswer": "Chole",
+      "description": "Chickpeas cooked in a savoury masala."
+    },
+    {
+      "id": 5,
+      "foodName": "Methi Masala",
+      "image": "assets/images/menu/methi-masala.jpg",
+      "blurImage": "",
+      "hint": "A spiced dish featuring fenugreek leaves.",
+      "options": [
+        "Methi Masala",
+        "Chole",
+        "Salad",
+        "Chapati"
+      ],
+      "correctAnswer": "Methi Masala",
+      "description": "A savoury masala preparation with methi."
+    },
+    {
+      "id": 6,
+      "foodName": "Kadhi Pakoda",
+      "image": "assets/images/menu/kadhi-pakoda.jpg",
+      "blurImage": "",
+      "hint": "A yogurt-based curry served with fried dumplings.",
+      "options": [
+        "Kadhi Pakoda",
+        "Bhopla Soup",
+        "Chole",
+        "Rice Kheer"
+      ],
+      "correctAnswer": "Kadhi Pakoda",
+      "description": "Comforting kadhi served with pakodas."
+    },
+    {
+      "id": 7,
+      "foodName": "Masala Bhat",
+      "image": "assets/images/menu/masala-bhat.jpg",
+      "blurImage": "",
+      "hint": "A flavourful rice dish seasoned with spices.",
+      "options": [
+        "Masala Bhat",
+        "Chapati",
+        "Mix Fries",
+        "Chole"
+      ],
+      "correctAnswer": "Masala Bhat",
+      "description": "Spiced rice served as a flavourful side."
+    },
+    {
+      "id": 8,
+      "foodName": "Chapati",
+      "image": "assets/images/menu/chapati.jpg",
+      "blurImage": "",
+      "hint": "A soft flatbread cooked on a hot tawa.",
+      "options": [
+        "Chapati",
+        "Bread Cutlets",
+        "Masala Bhat",
+        "Mix Fries"
+      ],
+      "correctAnswer": "Chapati",
+      "description": "Soft, freshly cooked flatbread."
+    },
+    {
+      "id": 9,
+      "foodName": "Mix Fries",
+      "image": "assets/images/menu/mix-fries.jpg",
+      "blurImage": "",
+      "hint": "A colourful mix of vegetables cooked together.",
+      "options": [
+        "Mix Fries",
+        "Salad",
+        "Bread Cutlets",
+        "Chapati"
+      ],
+      "correctAnswer": "Mix Fries",
+      "description": "A colourful mix of vegetables, lightly fried."
+    },
+    {
+      "id": 10,
+      "foodName": "Salad",
+      "image": "assets/images/menu/salad.jpg",
+      "blurImage": "",
+      "hint": "Fresh vegetables make this a refreshing side.",
+      "options": [
+        "Salad",
+        "Papadi Chat",
+        "Mix Fries",
+        "Bhopla Soup"
+      ],
+      "correctAnswer": "Salad",
+      "description": "A fresh and colourful vegetable salad."
+    },
+    {
+      "id": 11,
+      "foodName": "Rice Kheer",
+      "image": "assets/images/menu/rice-kheer.jpg",
+      "blurImage": "",
+      "hint": "A creamy dessert made with rice.",
+      "options": [
+        "Rice Kheer",
+        "Gajar Halwa",
+        "Bhopla Soup",
+        "Bread Cutlets"
+      ],
+      "correctAnswer": "Rice Kheer",
+      "description": "Creamy rice pudding topped with nuts."
+    },
+    {
+      "id": 12,
+      "foodName": "Gajar Halwa",
+      "image": "assets/images/menu/gajar-halwa.jpg",
+      "blurImage": "",
+      "hint": "A rich Indian dessert made with carrots.",
+      "options": [
+        "Gajar Halwa",
+        "Rice Kheer",
+        "Chole",
+        "Methi Masala"
+      ],
+      "correctAnswer": "Gajar Halwa",
+      "description": "A rich, sweet carrot dessert."
     }
   ],
   "finalMenu": {
-    "heading": "Our Grand Menu",
+    "heading": "Menu Card",
     "tagline": "Khao Piyo Aish Karo!",
     "categories": [
       {
-        "name": "Street Food Special",
-        "icon": "🥘",
+        "name": "Starters",
+        "icon": "🥗",
         "items": [
-          "Pav Bhaji",
-          "Masala Dosa"
+          {
+            "name": "Bread Cutlets",
+            "image": "assets/images/menu/bread-cutlets.jpg"
+          },
+          {
+            "name": "Papadi Chat",
+            "image": "assets/images/menu/papadi-chat.jpg"
+          },
+          {
+            "name": "Bhopla Soup",
+            "image": "assets/images/menu/bhopla-soup.jpg"
+          }
         ]
       },
       {
         "name": "Main Course",
         "icon": "🍛",
         "items": [
-          "Paneer Butter Masala"
+          {
+            "name": "Chole",
+            "image": "assets/images/menu/chole.jpg"
+          },
+          {
+            "name": "Methi Masala",
+            "image": "assets/images/menu/methi-masala.jpg"
+          },
+          {
+            "name": "Kadhi Pakoda",
+            "image": "assets/images/menu/kadhi-pakoda.jpg"
+          }
         ]
       },
       {
-        "name": "Sweet Endings",
+        "name": "Breads & Sides",
+        "icon": "🫓",
+        "items": [
+          {
+            "name": "Masala Bhat",
+            "image": "assets/images/menu/masala-bhat.jpg"
+          },
+          {
+            "name": "Chapati",
+            "image": "assets/images/menu/chapati.jpg"
+          },
+          {
+            "name": "Mix Fries",
+            "image": "assets/images/menu/mix-fries.jpg"
+          },
+          {
+            "name": "Salad",
+            "image": "assets/images/menu/salad.jpg"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
         "icon": "🍮",
         "items": [
-          "Gulab Jamun"
+          {
+            "name": "Rice Kheer",
+            "image": "assets/images/menu/rice-kheer.jpg"
+          },
+          {
+            "name": "Gajar Halwa",
+            "image": "assets/images/menu/gajar-halwa.jpg"
+          }
         ]
       }
     ],
-    "footer": "Made with love by Team B ❤️"
+    "footer": "Good Food... Good Mood..."
   }
 }
