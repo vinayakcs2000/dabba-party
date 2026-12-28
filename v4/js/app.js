@@ -6,7 +6,7 @@ function safeImg(img, src) { img.onerror = () => { img.onerror = null; img.src =
 
 const App = {
   cfg: null, team: null, soundOn: true, ac: null,
-  async fetchJSON(p) { const r = await fetch(p); if (!r.ok) throw new Error(p + ' (HTTP ' + r.status + ')'); return r.json(); },
+  async fetchJSON(p) { const r = await fetch(p, { cache: 'no-store' }); if (!r.ok) throw new Error(p + ' (HTTP ' + r.status + ')'); return r.json(); },
   fail(list) {
     const e = $('#error'); e.classList.remove('hidden'); e.replaceChildren(el('h3', '', 'Setup problem'));
     const ul = el('ul'); list.forEach(m => ul.append(el('li', '', m))); e.append(ul,
