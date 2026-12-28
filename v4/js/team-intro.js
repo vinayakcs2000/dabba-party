@@ -26,7 +26,8 @@ const TeamIntro = {
     if (cap) info.append(el('div', 'badge', '♛ TEAM CAPTAIN'));
     const n = String(this.i + 1).padStart(2, '0') + ' / ' + String(t.members.length).padStart(2, '0');
     info.append(el('p', 'kicker', n), el('h3', '', m.name), el('p', 'role', m.role), el('div', 'rule', ''),
-      el('p', 'resp', m.responsibility), el('p', 'bio', m.bio));
+      el('p', 'resp', m.responsibility));
+    if (m.bio) info.append(el('p', 'bio', m.bio));
     info.querySelector('.rule').append(el('span', '', '❖'));
     s.append(fr, info);
     document.querySelectorAll('#t-dots button').forEach((b, k) => b.classList.toggle('on', k === this.i));

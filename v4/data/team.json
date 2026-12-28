@@ -13,7 +13,6 @@
       "name": "Chaitanya",
       "role": "THE TEAM CAPTAIN",
       "responsibility": "Methi Masala",
-      "bio": "Contributing Methi Masala to the team menu.",
       "image": "assets/images/team/Chaitanya.jpg"
     },
     {
@@ -21,7 +20,6 @@
       "name": "Akash",
       "role": "TEAM MEMBER",
       "responsibility": "Salad and presentation with Chetan, Atish and Vinayak.",
-      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Akash.jpeg"
     },
     {
@@ -29,7 +27,6 @@
       "name": "Atish",
       "role": "TEAM MEMBER",
       "responsibility": "Salad and presentation with Chetan, Vinayak and Akash.",
-      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Atish.jpg"
     },
     {
@@ -37,7 +34,6 @@
       "name": "Akshay",
       "role": "TEAM MEMBER",
       "responsibility": "Chole",
-      "bio": "Contributing Chole to the team menu.",
       "image": "assets/images/team/Akshay.png"
     },
     {
@@ -45,7 +41,6 @@
       "name": "Chetan",
       "role": "TEAM MEMBER",
       "responsibility": "Salad and presentation with Atish, Vinayak and Akash.",
-      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Chetan.png"
     },
     {
@@ -53,7 +48,6 @@
       "name": "Deepti",
       "role": "TEAM MEMBER",
       "responsibility": "Contributing to Team B and helping make the Dabba Party memorable.",
-      "bio": "A valued member of Team B.",
       "image": "assets/images/team/Deepti.png"
     },
     {
@@ -61,7 +55,6 @@
       "name": "Ganesh",
       "role": "TEAM MEMBER",
       "responsibility": "Mix Fries and Kheer",
-      "bio": "Contributing Mix Fries and Kheer to the team menu.",
       "image": "assets/images/team/Ganesh.jpg"
     },
     {
@@ -69,7 +62,6 @@
       "name": "Gouri Mam",
       "role": "TEAM MEMBER",
       "responsibility": "Kadhi Pakoda and Masala Bhat",
-      "bio": "Preparing Kadhi Pakoda with Riya and contributing Masala Bhat.",
       "image": "assets/images/team/Gouri mam.JPG"
     },
     {
@@ -77,7 +69,6 @@
       "name": "Marina",
       "role": "TEAM MEMBER",
       "responsibility": "Papadi Chat with Vaibhav",
-      "bio": "Working with Vaibhav to contribute Papadi Chat.",
       "image": "assets/images/team/Marina.jpeg"
     },
     {
@@ -85,7 +76,6 @@
       "name": "Neha",
       "role": "TEAM MEMBER",
       "responsibility": "Bread Cutlets",
-      "bio": "Contributing Bread Cutlets to the team menu.",
       "image": "assets/images/team/Neha.jpeg"
     },
     {
@@ -93,7 +83,6 @@
       "name": "Pallavi",
       "role": "TEAM MEMBER",
       "responsibility": "Gajar Halwa",
-      "bio": "Bringing Gajar Halwa to finish the team menu on a sweet note.",
       "image": "assets/images/team/Pallavi.jpeg"
     },
     {
@@ -101,7 +90,6 @@
       "name": "Riya",
       "role": "TEAM MEMBER",
       "responsibility": "Kadhi Pakoda with Gouri Mam",
-      "bio": "Preparing Kadhi Pakoda together with Gouri Mam.",
       "image": "assets/images/team/Riya.jpg"
     },
     {
@@ -109,7 +97,6 @@
       "name": "Sourabh",
       "role": "TEAM MEMBER",
       "responsibility": "Chapati",
-      "bio": "Contributing Chapati to the team menu.",
       "image": "assets/images/team/sourabh.png"
     },
     {
@@ -117,7 +104,6 @@
       "name": "Vaibhav",
       "role": "TEAM MEMBER",
       "responsibility": "Papadi Chat with Marina",
-      "bio": "Working with Marina to contribute Papadi Chat.",
       "image": "assets/images/team/vaibhav.jpg"
     },
     {
@@ -125,7 +111,6 @@
       "name": "Vinayak",
       "role": "TEAM MEMBER",
       "responsibility": "Salad and presentation with Chetan, Atish and Akash.",
-      "bio": "Working with the team on the salad and its presentation.",
       "image": "assets/images/team/Vinayak.jpg"
     }
   ]
