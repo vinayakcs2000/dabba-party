@@ -5,7 +5,7 @@
   "backgroundMusic": "assets/sounds/bgsong.mp3",
   "captainId": "t2",
   "autoAdvance": true,
-  "autoAdvanceSeconds": 7,
+  "autoAdvanceSeconds": 15,
   "members": [
 
     {
