@@ -16,32 +16,11 @@
       "image": "assets/images/team/Chaitanya.jpg"
     },
     {
-      "id": "t1",
-      "name": "Akash",
-      "role": "TEAM MEMBER",
-      "responsibility": "Salad and presentation with Chetan, Atish and Vinayak.",
-      "image": "assets/images/team/Akash.jpeg"
-    },
-    {
-      "id": "t3",
-      "name": "Atish",
-      "role": "TEAM MEMBER",
-      "responsibility": "Salad and presentation with Chetan, Vinayak and Akash.",
-      "image": "assets/images/team/Atish.jpg"
-    },
-    {
       "id": "t4",
       "name": "Akshay",
       "role": "TEAM MEMBER",
       "responsibility": "Chole",
       "image": "assets/images/team/Akshay.png"
-    },
-    {
-      "id": "t5",
-      "name": "Chetan",
-      "role": "TEAM MEMBER",
-      "responsibility": "Salad and presentation with Atish, Vinayak and Akash.",
-      "image": "assets/images/team/Chetan.png"
     },
     {
       "id": "t6",
@@ -105,6 +84,27 @@
       "role": "TEAM MEMBER",
       "responsibility": "Papadi Chat with Marina",
       "image": "assets/images/team/vaibhav.jpg"
+    },
+    {
+      "id": "t1",
+      "name": "Akash",
+      "role": "TEAM MEMBER",
+      "responsibility": "Salad and presentation with Chetan, Atish and Vinayak.",
+      "image": "assets/images/team/Akash.jpeg"
+    },
+    {
+      "id": "t3",
+      "name": "Atish",
+      "role": "TEAM MEMBER",
+      "responsibility": "Salad and presentation with Chetan, Vinayak and Akash.",
+      "image": "assets/images/team/Atish.jpg"
+    },
+    {
+      "id": "t5",
+      "name": "Chetan",
+      "role": "TEAM MEMBER",
+      "responsibility": "Salad and presentation with Atish, Vinayak and Akash.",
+      "image": "assets/images/team/Chetan.png"
     },
     {
       "id": "t15",
